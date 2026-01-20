@@ -64,4 +64,4 @@ npx http-server .
 
 ## 📝 许可证
 
-MIT License © 2024 Flux of Origin Team
+MIT License © 2026
